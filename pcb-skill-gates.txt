@@ -1,0 +1,108 @@
+### courtyard_check
+==========================================================================
+COURTYARD SEPARATION   (courtyard = union of outline, pads and holes)
+==========================================================================
+component pairs        : 465
+courtyard OVERLAPS     : 0
+  gap <0 OVERLAP          0
+  gap 0.00-0.30           0
+  gap 0.30-0.50           0
+  gap 0.50-0.70           0
+  gap 0.70-1.00           3
+  gap 1.00-2.00          10
+  gap >2.00             452
+tightest 10 pairs:
+      0.931 mm  D7         R8        
+      0.931 mm  D5         R6        
+      0.931 mm  D6         R7        
+      1.185 mm  D4         R5        
+      1.185 mm  D2         R3        
+      1.185 mm  D3         R4        
+      1.449 mm  D1         F1        
+      1.511 mm  J4         R5        
+      1.511 mm  J2         R3        
+      1.511 mm  J3         R4        
+pairs closer than the 0.000 mm minimum: 0
+
+==========================================================================
+PAD / DRILL TO BOARD OUTLINE
+==========================================================================
+outline bbox           : 0.000 0.000 99.060 99.060  (99.060 x 99.060 mm)
+closest 10 pads (need >= 0.300 mm):
+      0.437 mm  J1         pad B1A12
+      1.237 mm  J1         pad B4A9
+      2.037 mm  J1         pad B5
+      2.413 mm  C1         pad 1
+      3.037 mm  D1         pad 1
+      3.037 mm  D1         pad 2
+      3.238 mm  F1         pad 1
+      3.238 mm  F1         pad 2
+      3.487 mm  C2         pad 2
+      3.487 mm  C2         pad 1
+pads inside the margin : 0
+closest drill          : 0.584 mm (via), need >= 0.300 mm
+drills inside the margin: 0
+
+==========================================================================
+HOLE TO HOLE  (NET-BLIND -- same net counts, see the module docstring)
+==========================================================================
+drilled features       : 162
+rule                   : 0.2997 mm between ANY two hole edges
+violations             : 0
+
+failed gate groups: 0
+
+### body_clearance
+==========================================================================
+BODY-TO-BODY CLEARANCE   (every part against every part, no size filter)
+==========================================================================
+bodies considered      : 31
+pairs measured (<= 3.0 mm apart): 18
+body sources           : {'assembly': 31}
+
+tightest 15 pairs:
+      1.622 mm  D7         R8        
+      1.622 mm  D6         R7        
+      1.622 mm  D5         R6        
+      1.867 mm  J4         R5        
+      1.867 mm  J2         R3        
+      1.867 mm  J3         R4        
+      1.876 mm  D4         R5        
+      1.876 mm  D2         R3        
+      1.876 mm  D3         R4        
+      1.886 mm  J5         R2        
+      1.905 mm  C1         J5        
+      2.069 mm  J1         R1        
+      2.449 mm  D1         F1        
+      2.794 mm  J6         J7        
+      2.794 mm  J5         J6        
+
+VIOLATIONS (overlapping bodies): 0
+
+### channels
+==========================================================================
+ROUTING CHANNELS   (measured against THIS board's rules, not a constant)
+==========================================================================
+clearance rule         : 0.1020 mm
+via pad                : 0.5000 mm
+=> a via needs         : 0.7040 mm of clear corridor
+track width assumed    : 0.1000 mm
+
+  horizontal corridors (sampling every 0.25 mm of y)
+    free spans sampled    : 1252
+    via-capable (>= 0.704) : 1252 (100 %)
+    dead ends (< 0.704 mm) : 0
+    track lanes per span  : 3:32, 4:9, 5:9, 6:9, >=8:1193
+    widest 5              : [(99.06, 'y=0.00'), (99.06, 'y=0.25'), (99.06, 'y=0.50'), (99.06, 'y=0.75'), (99.06, 'y=1.00')]
+
+  vertical corridors (sampling every 0.25 mm of x)
+    free spans sampled    : 1182
+    via-capable (>= 0.704) : 1182 (100 %)
+    dead ends (< 0.704 mm) : 0
+    track lanes per span  : 6:8, >=8:1174
+    widest 5              : [(99.06, 'x=37.75'), (99.06, 'x=65.50'), (99.06, 'x=92.00'), (99.06, 'x=92.25'), (99.06, 'x=92.50')]
+
+==========================================================================
+ESCAPE   (every part needs one side offering 0.704 mm)
+==========================================================================
+parts with NO via-capable side: 0

@@ -1,0 +1,431 @@
+{
+  "dir": "/workspace/esp32c3-power-board/esp32c3_power_hub",
+  "design": "/workspace/esp32c3-power-board/design.json",
+  "name": "esp32c3_power_hub",
+  "schematic": {
+    "parts": 31,
+    "blocks": [],
+    "wiring": "ai-authored",
+    "segments": 63,
+    "flags": 53,
+    "ports": 0,
+    "layout": {
+      "strategy": "ai-authored"
+    }
+  },
+  "pcb": {
+    "parts": 31,
+    "mode": "routed",
+    "source": "record-emitter",
+    "layout": "ai-authored",
+    "tracks": 156,
+    "vias": 22,
+    "board": {
+      "width": 3900,
+      "height": 3900
+    },
+    "rats": 0
+  },
+  "bom": [
+    {
+      "ref": "J1",
+      "device": "USB-C 5V IN",
+      "value": "TYPE-C-31-M-12",
+      "footprint": "FP_USB_C-6_L9.9-W6.2-P0.65",
+      "lcsc": null
+    },
+    {
+      "ref": "R1",
+      "device": null,
+      "value": "5.1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R2",
+      "device": null,
+      "value": "5.1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "F1",
+      "device": "PTC 2A",
+      "value": "2A",
+      "footprint": "FP_F1206",
+      "lcsc": null
+    },
+    {
+      "ref": "D1",
+      "device": "TVS 5V",
+      "value": "SMBJ5.0A",
+      "footprint": "SMA",
+      "lcsc": null
+    },
+    {
+      "ref": "C1",
+      "device": "470uF 10V",
+      "value": "470uF",
+      "footprint": "FP_CP_RADIAL_D8",
+      "lcsc": null
+    },
+    {
+      "ref": "C2",
+      "device": null,
+      "value": "10uF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "C3",
+      "device": null,
+      "value": "100nF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "C4",
+      "device": null,
+      "value": "100nF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "C5",
+      "device": null,
+      "value": "100nF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "C6",
+      "device": null,
+      "value": "100nF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "C7",
+      "device": null,
+      "value": "100nF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "C8",
+      "device": null,
+      "value": "100nF",
+      "footprint": "C0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R3",
+      "device": null,
+      "value": "1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "D2",
+      "device": "PWR LED",
+      "value": "RED",
+      "footprint": "LED0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R4",
+      "device": null,
+      "value": "1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "D3",
+      "device": "PWR LED",
+      "value": "RED",
+      "footprint": "LED0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R5",
+      "device": null,
+      "value": "1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "D4",
+      "device": "PWR LED",
+      "value": "RED",
+      "footprint": "LED0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R6",
+      "device": null,
+      "value": "1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "D5",
+      "device": "PWR LED",
+      "value": "RED",
+      "footprint": "LED0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R7",
+      "device": null,
+      "value": "1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "D6",
+      "device": "PWR LED",
+      "value": "RED",
+      "footprint": "LED0603",
+      "lcsc": null
+    },
+    {
+      "ref": "R8",
+      "device": null,
+      "value": "1k",
+      "footprint": "R0603",
+      "lcsc": null
+    },
+    {
+      "ref": "D7",
+      "device": "PWR LED",
+      "value": "RED",
+      "footprint": "LED0603",
+      "lcsc": null
+    },
+    {
+      "ref": "J2",
+      "device": "ESP32-C3 MINI SOCKET",
+      "value": "2x8 2.54mm",
+      "footprint": "FP_HDR2R-16_L20.1-W17.5-P2.54",
+      "lcsc": null
+    },
+    {
+      "ref": "J3",
+      "device": "ESP32-C3 MINI SOCKET",
+      "value": "2x8 2.54mm",
+      "footprint": "FP_HDR2R-16_L20.1-W17.5-P2.54",
+      "lcsc": null
+    },
+    {
+      "ref": "J4",
+      "device": "ESP32-C3 MINI SOCKET",
+      "value": "2x8 2.54mm",
+      "footprint": "FP_HDR2R-16_L20.1-W17.5-P2.54",
+      "lcsc": null
+    },
+    {
+      "ref": "J5",
+      "device": "ESP32-C3 CORE 30P SOCKET",
+      "value": "2x15 2.54mm",
+      "footprint": "FP_HDR2R-30_L37.8-W25.1-P2.54",
+      "lcsc": null
+    },
+    {
+      "ref": "J6",
+      "device": "ESP32-C3 CORE 30P SOCKET",
+      "value": "2x15 2.54mm",
+      "footprint": "FP_HDR2R-30_L37.8-W25.1-P2.54",
+      "lcsc": null
+    },
+    {
+      "ref": "J7",
+      "device": "ESP32-C3 CORE 30P SOCKET",
+      "value": "2x15 2.54mm",
+      "footprint": "FP_HDR2R-30_L37.8-W25.1-P2.54",
+      "lcsc": null
+    }
+  ],
+  "elapsed_ms": 124,
+  "generatedAt": "2026-12-17T16:03:08.498Z",
+  "issues": [],
+  "validate": {
+    "errors": [],
+    "warnings": []
+  },
+  "erc": {
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "sheets": [
+        {
+          "sheet": "Schematic1/P1",
+          "components": 85,
+          "pins": 245,
+          "nets": 11,
+          "unconnected": 123
+        }
+      ],
+      "pcbs": [
+        {
+          "pcb": "PCB1",
+          "pads": 192,
+          "nets": 11
+        }
+      ]
+    }
+  },
+  "netcheck": {
+    "match": true,
+    "summary": {
+      "schematic": {
+        "pins": 69,
+        "nets": 11,
+        "parts": 31
+      },
+      "pcb": [
+        {
+          "pcb": "PCB1",
+          "pads": 192
+        }
+      ],
+      "unconnected": 0
+    },
+    "issues": []
+  },
+  "audit": {
+    "ok": true,
+    "specAvailable": true,
+    "netcheck": {
+      "match": true,
+      "summary": {
+        "schematic": {
+          "pins": 69,
+          "nets": 11,
+          "parts": 31
+        },
+        "pcb": [
+          {
+            "pcb": "PCB1",
+            "pads": 192
+          }
+        ],
+        "unconnected": 0
+      },
+      "issues": []
+    },
+    "diff": {
+      "ok": true,
+      "nets": []
+    },
+    "missingPins": [],
+    "pinTwice": {
+      "spec": [],
+      "built": []
+    },
+    "ncViolations": [],
+    "suspicions": []
+  },
+  "intent": {
+    "errors": [],
+    "warnings": [],
+    "checks": [
+      {
+        "id": "polarity",
+        "parts": 8
+      }
+    ],
+    "stats": {
+      "rules": 8,
+      "ran": 1
+    }
+  },
+  "lint": {
+    "sheets": [
+      {
+        "sheet": "Schematic1/P1",
+        "file": "/workspace/esp32c3-power-board/esp32c3_power_hub/sch/Schematic1/P1.esch2",
+        "findings": [
+          {
+            "code": "L010",
+            "level": "warn",
+            "msg": "wire endpoint 240,655 touches nothing",
+            "at": "240,655"
+          },
+          {
+            "code": "L010",
+            "level": "warn",
+            "msg": "wire endpoint 240,665 touches nothing",
+            "at": "240,665"
+          },
+          {
+            "code": "L010",
+            "level": "warn",
+            "msg": "wire endpoint 130,310 touches nothing",
+            "at": "130,310"
+          },
+          {
+            "code": "L010",
+            "level": "warn",
+            "msg": "wire endpoint 130,260 touches nothing",
+            "at": "130,260"
+          }
+        ],
+        "score": 92,
+        "counts": {
+          "parts": 31,
+          "wires": 63
+        }
+      }
+    ],
+    "findings": [
+      {
+        "code": "L010",
+        "level": "warn",
+        "msg": "wire endpoint 240,655 touches nothing",
+        "at": "240,655"
+      },
+      {
+        "code": "L010",
+        "level": "warn",
+        "msg": "wire endpoint 240,665 touches nothing",
+        "at": "240,665"
+      },
+      {
+        "code": "L010",
+        "level": "warn",
+        "msg": "wire endpoint 130,310 touches nothing",
+        "at": "130,310"
+      },
+      {
+        "code": "L010",
+        "level": "warn",
+        "msg": "wire endpoint 130,260 touches nothing",
+        "at": "130,260"
+      }
+    ],
+    "errors": 0,
+    "warnings": 4,
+    "score": 92
+  },
+  "drc": {
+    "mode": "routed",
+    "skipped": [],
+    "findings": [
+      {
+        "code": "D006",
+        "level": "warn",
+        "msg": "no copper pour on the board (expected a ground plane)",
+        "fix": "add the ground pour in the EasyEDA client (this skill never pours); or record why a plane is not required"
+      }
+    ],
+    "errors": 0,
+    "warnings": 1,
+    "score": 96,
+    "counts": {
+      "pads": 192,
+      "tracks": 156,
+      "vias": 22,
+      "pours": 0
+    }
+  }
+}
